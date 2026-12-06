@@ -3177,7 +3177,7 @@
         },
         {
           "group": "Main",
-          "text": "1 can pickled jalapeños"
+          "text": "1 can (7 oz) pickled jalapeños"
         },
         {
           "group": "Main",
@@ -3196,19 +3196,19 @@
           "text": "1 tsp chicken bouillon"
         }
       ],
-      "steps": [],
-      "notes": [
-        "Preparation instructions and can size were not provided."
+      "steps": [
+        "Blend everything together."
       ],
+      "notes": [],
       "useWith": [],
       "meta": [],
       "nutrition": [],
       "reference": [],
-      "status": "ingredients-only",
+      "status": "complete",
       "badges": [
-        "ingredients-only"
+        "complete"
       ],
-      "searchText": "pickled jalapeño green sauce sauces & dressings 2 cups greek yogurt 1 cup 2% cottage cheese 1 can pickled jalapeños 1 garlic clove 1/4 large onion big handful of cilantro 1 tsp chicken bouillon preparation instructions and can size were not provided."
+      "searchText": "pickled jalapeño green sauce sauces & dressings 2 cups greek yogurt 1 cup 2% cottage cheese 1 can (7 oz) pickled jalapeños 1 garlic clove 1/4 large onion big handful of cilantro 1 tsp chicken bouillon blend everything together."
     },
     {
       "id": "roasted-garlic-parmesan-protein-sauce",
@@ -4501,5 +4501,5 @@
       "searchText": "tropical paradise smoothie smoothies 1 cup kale 1/2 cup pineapple chunks 1/2 cup mango chunks 1/2 cup coconut milk 1 tbsp chia seeds"
     }
   ],
-  "catalogRevision": "679ac66ae16a"
+  "catalogRevision": "67957cb0a716"
 }
