@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 76,
+  "count": 77,
   "categories": [
     "Bowls & Salads",
     "Cooking Reference",
@@ -3161,6 +3161,56 @@
       "searchText": "peri peri garlic yogurt sauce sauces & dressings 1/2 cup greek yogurt 1 tsp peri peri seasoning pinch salt 1 tsp lemon juice 2 garlic cloves 1/2 tsp paprika 1 tsp honey 1 tbsp water chicken rice bowls wraps roasted vegetables"
     },
     {
+      "id": "pickled-jalape-o-green-sauce",
+      "title": "Pickled Jalapeño Green Sauce",
+      "category": "Sauces & Dressings",
+      "source": null,
+      "servings": null,
+      "ingredients": [
+        {
+          "group": "Main",
+          "text": "2 cups Greek yogurt"
+        },
+        {
+          "group": "Main",
+          "text": "1 cup 2% cottage cheese"
+        },
+        {
+          "group": "Main",
+          "text": "1 can pickled jalapeños"
+        },
+        {
+          "group": "Main",
+          "text": "1 garlic clove"
+        },
+        {
+          "group": "Main",
+          "text": "1/4 large onion"
+        },
+        {
+          "group": "Main",
+          "text": "Big handful of cilantro"
+        },
+        {
+          "group": "Main",
+          "text": "1 tsp chicken bouillon"
+        }
+      ],
+      "steps": [],
+      "notes": [
+        "Preparation instructions and can size were not provided."
+      ],
+      "useWith": [],
+      "meta": [],
+      "nutrition": [],
+      "reference": [],
+      "status": "ingredients-only",
+      "badges": [
+        "ingredients-only"
+      ],
+      "searchText": "pickled jalapeño green sauce sauces & dressings 2 cups greek yogurt 1 cup 2% cottage cheese 1 can pickled jalapeños 1 garlic clove 1/4 large onion big handful of cilantro 1 tsp chicken bouillon preparation instructions and can size were not provided."
+    },
+    {
       "id": "roasted-garlic-parmesan-protein-sauce",
       "title": "Roasted Garlic Parmesan Protein Sauce",
       "category": "Sauces & Dressings",
@@ -4451,5 +4501,5 @@
       "searchText": "tropical paradise smoothie smoothies 1 cup kale 1/2 cup pineapple chunks 1/2 cup mango chunks 1/2 cup coconut milk 1 tbsp chia seeds"
     }
   ],
-  "catalogRevision": "4f4c87f5f7bd"
+  "catalogRevision": "679ac66ae16a"
 }
