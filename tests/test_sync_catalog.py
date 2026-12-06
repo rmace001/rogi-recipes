@@ -62,6 +62,22 @@ class SyncCatalogTests(unittest.TestCase):
         patcher.start()
         self.addCleanup(patcher.stop)
 
+    def test_red_curry_chicken_source_is_exact_and_tracking_is_removed(self):
+        url = 'https://www.instagram.com/reel/DHwE1vcu1jX/'
+        recipe = parse_entry('Mains', 'Crispy Chicken & Charred Cabbage in Red Curry Broth', [
+            'Source: Instagram Reel — ' + url + '?utm_source=ig_web_button_share_sheet',
+            'Ingredients:', '- 4 boneless, skin-on chicken thighs',
+            '- 7 oz coconut milk', '- 16 oz chicken broth',
+            'Steps:', '1. Start the chicken skin-side down in a cold pan.',
+            'Notes:', '- Servings are not specified.'])
+        self.assertEqual(recipe['source'], {'label': 'Instagram Reel', 'url': url, 'platform': 'instagram'})
+        self.assertEqual(recipe['ingredients'][1]['text'], '7 oz coconut milk')
+        self.assertEqual(recipe['ingredients'][2]['text'], '16 oz chicken broth')
+        self.assertIsNone(recipe['servings'])
+        self.assertNotIn('utm_source', json.dumps(recipe))
+        for unreviewed in (url.replace('DHwE1vcu1jX', 'DHwE1vcu1jY'), url + 'private/'):
+            self.assertIsNone(parse_entry('Mains', 'Other', ['Source: Instagram Reel — ' + unreviewed])['source'])
+
     def test_short_rib_bowl_reviewed_fields(self):
         title = 'Spicy Short Rib Coconut Curry Brothy Rice Bowls'
 

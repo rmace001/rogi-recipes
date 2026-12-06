@@ -33,6 +33,7 @@ SHORT_RIB_REVIEWED_BULLETS = {
 # but keeps attribution generic; changed labels also fall back to generic.
 REVIEWED_SOURCE_LABELS = {
     SHORT_RIB_URL: "Brita Cooks",
+    "https://www.instagram.com/reel/DHwE1vcu1jX/": "Instagram Reel",
     "https://www.instagram.com/reel/DfY98OytZr-/": "Instagram Reel — @themacrosnerd",
     "https://www.instagram.com/reel/Dbe4svTK3Pq/": "Instagram Reel — Daniella Christie (@daniyellla)",
     "https://www.instagram.com/reel/DFT-yfhtjoa/": "Instagram Reel — Alissa Nguyen Won (@alissanguyen_)",
