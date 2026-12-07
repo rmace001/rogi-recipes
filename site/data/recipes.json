@@ -3169,7 +3169,7 @@
       "ingredients": [
         {
           "group": "Main",
-          "text": "2 cups Greek yogurt"
+          "text": "1 cup Greek yogurt"
         },
         {
           "group": "Main",
@@ -3208,7 +3208,7 @@
       "badges": [
         "complete"
       ],
-      "searchText": "pickled jalapeño green sauce sauces & dressings 2 cups greek yogurt 1 cup 2% cottage cheese 1 can (7 oz) pickled jalapeños 1 garlic clove 1/4 large onion big handful of cilantro 1 tsp chicken bouillon blend everything together."
+      "searchText": "pickled jalapeño green sauce sauces & dressings 1 cup greek yogurt 1 cup 2% cottage cheese 1 can (7 oz) pickled jalapeños 1 garlic clove 1/4 large onion big handful of cilantro 1 tsp chicken bouillon blend everything together."
     },
     {
       "id": "roasted-garlic-parmesan-protein-sauce",
@@ -4501,5 +4501,5 @@
       "searchText": "tropical paradise smoothie smoothies 1 cup kale 1/2 cup pineapple chunks 1/2 cup mango chunks 1/2 cup coconut milk 1 tbsp chia seeds"
     }
   ],
-  "catalogRevision": "67957cb0a716"
+  "catalogRevision": "ca168b23269f"
 }
